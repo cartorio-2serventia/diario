@@ -1,5 +1,5 @@
 {
- "atualizado_em": "28/12/2026 21:02",
+ "atualizado_em": "29/12/2026 08:00",
  "cartorio_nome": "2a Serventia Extrajudicial de Tabelionato de Bom Jesus/PI",
  "dias": [
   {
@@ -476,19 +476,6 @@
    "contagem": {
     "extrajudicial": 0,
     "fermojupi": 0,
-    "judicial_bomjesus": 1,
-    "judicial_currais": 0,
-    "judicial_redencao": 0,
-    "judicial_serventia": 0
-   },
-   "cartorio": 0
-  },
-  {
-   "data": "2026-10-29",
-   "dia_semana": "quinta-feira",
-   "contagem": {
-    "extrajudicial": 18,
-    "fermojupi": 14,
     "judicial_bomjesus": 1,
     "judicial_currais": 0,
     "judicial_redencao": 0,
